@@ -66,3 +66,7 @@ Use text or icons alongside colour for alarms and critical actions. The themes d
 Select another theme, remove the package through HACS or delete the manually installed YAML file, then reload themes.
 
 [Home Assistant frontend documentation](https://www.home-assistant.io/integrations/frontend/) · [HACS theme documentation](https://www.hacs.xyz/docs/publish/theme/)
+
+## Licence
+
+Released under the [MIT Licence](LICENSE).
